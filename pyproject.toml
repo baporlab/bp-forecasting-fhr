@@ -1,0 +1,30 @@
+[project]
+name = "bp-forecasting-fhr"
+version = "1.0.0"
+description = "External validation of the forecasting-based hypotension risk (FHR) score on VitalDB"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "numpy==1.26.4",
+    "pandas==2.3.3",
+    "scipy==1.15.3",
+    "scikit-learn==1.7.2",
+    "matplotlib==3.10.9",
+    "tqdm==4.67.3",
+    "joblib",
+    "requests",
+    "torch==2.1.0",
+    "vitaldb==1.7.2",
+    "jupyterlab==4.5.7",
+    "ipykernel==7.2.0",
+    "ipywidgets==8.1.8",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

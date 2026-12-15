@@ -1,0 +1,13 @@
+# environments
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# VitalDB data downloaded or derived by the pipeline: never commit
+/data/
+
+# results of your own run
+/outputs/

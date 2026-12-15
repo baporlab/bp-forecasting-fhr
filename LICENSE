@@ -1,0 +1,53 @@
+bp-forecasting-fhr: forecasting-based hypotension risk (FHR) score - external validation code and model weights
+
+Copyright (c) 2026 Asan Medical Center, Seoul, Republic of Korea, and the authors.
+
+The repository has two parts with different licenses. Both allow non-commercial
+use only.
+
+1. Analysis code and documentation
+
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+   This covers everything except the files listed under 2.
+
+   fhr/labels.py is adapted from the analysis code of Mulder et al.
+   (https://github.com/crph-utwente/HPIvalidation, main_analysis.py),
+   (c) 2024 CRPH group of the University of Twente, licensed under CC BY-NC-SA 4.0.
+   The changes are described at the top of that file. If you use it, please also cite:
+
+     Mulder MP, Harmannij-Markusse M, Fresiello L, Donker DW, Potters JW.
+     The Hypotension Prediction Index is equally effective in predicting
+     intraoperative hypotension during non-cardiac surgery compared to a mean
+     arterial pressure threshold: a prospective observational study.
+     Anesthesiology 2024. doi: 10.1097/ALN.0000000000004990
+
+2. Model weights
+
+   Creative Commons Attribution-NonCommercial 4.0 International
+   (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/legalcode
+   together with the commercial-use condition below.
+
+   This covers
+     - the trained model weights (weights/fhr_lstm.pth),
+     - the conformal-prediction calibration file (weights/conformal_calibration.npz).
+
+Commercial use
+
+The model weights and the calibration file may not be used for commercial
+purposes. This includes, without limitation, incorporating them, or any model
+derived from them, into a commercial product or service. Any commercial use
+requires a prior written agreement with Asan Medical Center. To request one,
+contact the corresponding author of the accompanying article.
+
+Disclaimer
+
+The model is a research tool. It is not a medical device, has not been approved
+by any regulatory authority, and must not be used for clinical decision making.
+The materials are provided "as is", without warranty of any kind.
+
+Third-party data
+
+VitalDB data are not part of this repository. They are downloaded by the user
+and are subject to the VitalDB Data Use Agreement (https://vitaldb.net/dataset/).
